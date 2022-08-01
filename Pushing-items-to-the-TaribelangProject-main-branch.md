@@ -8,4 +8,10 @@ To create a branch:
 ![branch3](https://user-images.githubusercontent.com/110280664/182059152-bb315558-33d5-4979-b866-a83819bd162b.PNG)
 4. Click on your branch
 ![branch4](https://user-images.githubusercontent.com/110280664/182059320-1ccb76d3-05ee-45c9-83e7-805932a62ae4.PNG)
+Here you are free to upload the files you want to, or edit files:
+![branch5](https://user-images.githubusercontent.com/110280664/182059490-377c682e-d07d-4819-ba37-83ae03af3a9c.PNG)<br>
+Edit files by clicking the pencil:
+![branch6](https://user-images.githubusercontent.com/110280664/182059941-34e5b73a-0f79-49be-82d0-0b963a68df01.PNG)<br>
+
+
 
