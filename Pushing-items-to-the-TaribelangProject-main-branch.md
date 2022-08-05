@@ -3,7 +3,7 @@
 > First, I'll explain this GitHub repository's three types of branches.
 1. `release` - only @samh06 will ever push to this repository; this is a polished confirmed to be working version of the main branch.
 2. `main` - this is the combined code from any other branches; you don't ever push to this, only make pull requests (aka PRs).
-3. any other branches - this is where most of the programming will be pushed to.
+3. _any other branches_ - this is where most of the programming will be pushed to.
 
 ## Table of Contents:
 * Creating a branch from GitHub Desktop (preferred)
