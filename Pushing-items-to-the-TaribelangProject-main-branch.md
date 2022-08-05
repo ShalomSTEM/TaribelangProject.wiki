@@ -46,9 +46,13 @@ Edit files by clicking the pencil:
 > Open the repository folder (in your Documents/Github/TaribelangProject) and save it.
 ## 2. Save your changes and go back to GHD
 > Save any changes you made and go back to GHD; you should see a similar screen to the one shown below with the changes you made <br>
-![photo](photo)
+![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144043.png?raw=true)
 ## 3. Write a commit message and press Commit to (repository name
-
+> as shown in photo <br>
+![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144053.png?raw=true)
+## 4. Press push to origin
+> as shown in photo <br>
+![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144050.png?raw=true)
 ## Submitting a Pull Request
 ## 1. Click Contribute <br>
 ![pr1](https://user-images.githubusercontent.com/110280664/182060651-dad43eac-93d6-4c42-affa-d497bb1d9b5a.PNG)<br>
