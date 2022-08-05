@@ -47,7 +47,8 @@ Edit files by clicking the pencil:
 ## 2. Save your changes and go back to GHD
 > Save any changes you made and go back to GHD; you should see a similar screen to the one shown below with the changes you made <br>
 ![photo](photo)
-## 3. 
+## 3. Write a commit message and press Commit to (repository name
+
 ## Submitting a Pull Request
 ## 1. Click Contribute <br>
 ![pr1](https://user-images.githubusercontent.com/110280664/182060651-dad43eac-93d6-4c42-affa-d497bb1d9b5a.PNG)<br>
