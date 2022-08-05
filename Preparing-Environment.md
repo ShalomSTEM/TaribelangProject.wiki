@@ -11,5 +11,11 @@
 > You'll be able to find it the same way as Powershell, as shown below
 ![GitHubDesktop1](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20074016.png?raw=true)
 ### 4. Sign in to GitHub Desktop
-> I am unable to get back to the original welcome screen, but you'll be able to see a _Sign into GitHub.com_ button just below the middle-left of the screen.
-### 5. 
+> Just press the _Sign into GitHub.com_ button just below the middle-left of the screen and follow the prompts in your browser.
+![GitHubDesktop2](picture)
+### 5. Cloning the project
+> Select the project either `ShalomSTEM/TaribelangProject` or `ShalomSTEM/graphics` and press `Clone (repository name)`
+![photo](photo)
+### 6. Done!
+> You are now done! Make sure to follow onto the next guide once you are ready, make sure to press _Fetch origin_ as well.
+![photo](photo)
