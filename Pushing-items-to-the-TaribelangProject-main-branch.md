@@ -1,4 +1,18 @@
-## Creating a branch
+# Using GitHub
+### Pushing to the main branch
+> First, I'll explain this GitHub repository's three types of branches.
+1. `release` - only @samh06 will ever push to this repository; this is a polished confirmed to be working version of the main branch.
+2. `main` - this is the combined code from any other branches; you don't ever push to this, only make pull requests (aka PRs).
+3. any other branches - this is where most of the programming will be pushed to.
+
+## Table of Contents:
+* Creating a branch from GitHub Desktop (preferred)
+* Creating a branch online
+* Making a PR request to push to the main branch.
+
+## Creating a branch from GitHub Desktop
+
+## Creating a branch online
 To create a branch:
 1. Click the "branch" button <br>
 ![branch1](https://user-images.githubusercontent.com/110280664/182055074-0fdefa41-768c-4064-bd62-419cccb76c8d.PNG) <br>
@@ -8,7 +22,7 @@ To create a branch:
 ![branch3](https://user-images.githubusercontent.com/110280664/182059152-bb315558-33d5-4979-b866-a83819bd162b.PNG)
 4. Click on your branch
 ![branch4](https://user-images.githubusercontent.com/110280664/182059320-1ccb76d3-05ee-45c9-83e7-805932a62ae4.PNG)
-Here you are free to upload the files you want to, or edit files
+Here you are free to upload the files you want to or edit files
 ![branch5](https://user-images.githubusercontent.com/110280664/182059490-377c682e-d07d-4819-ba37-83ae03af3a9c.PNG)<br>
 Edit files by clicking the pencil:
 ![branch6](https://user-images.githubusercontent.com/110280664/182059941-34e5b73a-0f79-49be-82d0-0b963a68df01.PNG)<br>
