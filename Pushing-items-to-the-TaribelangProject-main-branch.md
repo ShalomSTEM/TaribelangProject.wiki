@@ -6,13 +6,13 @@
 3. _any other branches_ - this is where most of the programming will be pushed to.
 
 > also GHD = GitHub Desktop
-## Table of Contents:
-* Creating a branch from GHD (preferred)
-* Creating a branch online
-* Committing a change in GHD
-* Making a PR request to push to the main branch.
+## Table of Contents (hyperlinks):
+* [Creating a branch from GHD **(preferred)**](#GHD-branch)
+* [Creating a branch online](#Online-branch)
+* [Committing a change in GHD](#committing)
+* [Making a PR request to push to the main branch](#PR)
 
-## Creating a branch from GHD
+## Creating a branch from GHD<a name="GHD-branch" />
 ## 1. Get to the Taribelang Project repository in GHD
 > Same screen as you should've been at the end of the previous guide.
 ![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20104749.png?raw=true)
@@ -25,8 +25,7 @@
 > Press the publish to GitHub button as shown below, this will make the branch show up for everyone else on GitHub.
 ![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144050.png?raw=true)
 ## Now you're free to make changes in PyCharm
-
-## Creating a branch online
+## Creating a branch online<a name="Online-branch" />
 To create a branch:
 1. Click the "branch" button <br>
 ![branch1](https://user-images.githubusercontent.com/110280664/182055074-0fdefa41-768c-4064-bd62-419cccb76c8d.PNG) <br>
@@ -40,8 +39,7 @@ Here you are free to upload the files you want to or edit files
 ![branch5](https://user-images.githubusercontent.com/110280664/182059490-377c682e-d07d-4819-ba37-83ae03af3a9c.PNG)<br>
 Edit files by clicking the pencil:
 ![branch6](https://user-images.githubusercontent.com/110280664/182059941-34e5b73a-0f79-49be-82d0-0b963a68df01.PNG)<br>
-
-## Submitting changes via GHD
+## Submitting changes via GHD<a name="committing" />
 ## 1. Make your changes
 > Open the repository folder (in your Documents/Github/TaribelangProject) and save it.
 ## 2. Save your changes and go back to GHD
@@ -52,8 +50,8 @@ Edit files by clicking the pencil:
 ![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144053.png?raw=true)
 ## 4. Press push to origin
 > as shown in photo <br>
-![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144050.png?raw=true)
-## Submitting a Pull Request
+![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144050.png?raw=true)<br>
+## Submitting a Pull Request<a name="PR" />
 ## 1. Click Contribute <br>
 ![pr1](https://user-images.githubusercontent.com/110280664/182060651-dad43eac-93d6-4c42-affa-d497bb1d9b5a.PNG)<br>
 ## 2. Click Open Pull Request <br>
