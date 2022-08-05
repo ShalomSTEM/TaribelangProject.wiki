@@ -5,23 +5,27 @@
 2. `main` - this is the combined code from any other branches; you don't ever push to this, only make pull requests (aka PRs).
 3. _any other branches_ - this is where most of the programming will be pushed to.
 
+> also GHD = GitHub Desktop
 ## Table of Contents:
-* Creating a branch from GitHub Desktop (preferred)
+* Creating a branch from GHD (preferred)
 * Creating a branch online
+* Committing a change in GHD
 * Making a PR request to push to the main branch.
 
-## Creating a branch from GitHub Desktop
-## 1. Get to the Taribelang Project page
+## Creating a branch from GHD
+## 1. Get to the Taribelang Project repository in GHD
 > Same screen as you should've been at the end of the previous guide.
-![photo](photo)
+![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20104749.png?raw=true)
 ## 2. Press the branch button
 > At the top of the screen there will be a branch button that will most likely say main below it, as seen in the photo just below step 3.
 ## 3. Press the create branch button
 > Press the create branch button and name it, as shown in the photo below.
-![photo](photo)
+![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20122350.png?raw=true)
 ## 4. Publish to GitHub
 > Press the publish to GitHub button as shown below, this will make the branch show up for everyone else on GitHub.
 ![photo](photo)
+## Now you're free to make changes in PyCharm
+
 ## Creating a branch online
 To create a branch:
 1. Click the "branch" button <br>
@@ -36,6 +40,7 @@ Here you are free to upload the files you want to or edit files
 ![branch5](https://user-images.githubusercontent.com/110280664/182059490-377c682e-d07d-4819-ba37-83ae03af3a9c.PNG)<br>
 Edit files by clicking the pencil:
 ![branch6](https://user-images.githubusercontent.com/110280664/182059941-34e5b73a-0f79-49be-82d0-0b963a68df01.PNG)<br>
+
 ## Submitting a Pull Request
 1. Click Contribute
 ![pr1](https://user-images.githubusercontent.com/110280664/182060651-dad43eac-93d6-4c42-affa-d497bb1d9b5a.PNG)<br>
