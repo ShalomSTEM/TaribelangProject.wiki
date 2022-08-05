@@ -42,13 +42,13 @@ Edit files by clicking the pencil:
 ![branch6](https://user-images.githubusercontent.com/110280664/182059941-34e5b73a-0f79-49be-82d0-0b963a68df01.PNG)<br>
 
 ## Submitting a Pull Request
-1. Click Contribute
+## 1. Click Contribute <br>
 ![pr1](https://user-images.githubusercontent.com/110280664/182060651-dad43eac-93d6-4c42-affa-d497bb1d9b5a.PNG)<br>
-2. Click Open Pull Request
+## 2. Click Open Pull Request <br>
 ![pr2](https://user-images.githubusercontent.com/110280664/182060797-550448b0-0674-468b-8216-fa88e02cfdfb.PNG)<br>
-3. Create a title explaining your change and click create pull request
+## 3. Create a title explaining your change and click create pull request <br>
 ![pr3](https://user-images.githubusercontent.com/110280664/182061253-0cd9f9ed-1904-40c9-9bf2-2977446a920a.PNG)<br>
-Then you can wait for someone to accept it.
+### Then you can wait for someone to accept it.
 
 
 
