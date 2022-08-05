@@ -7,6 +7,7 @@
 ![Install1](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20073358.png?raw=true)
 ### 2. Type in: `winget install -e --id GitHub.GitHubDesktop`
 > Then follow the prompts, as shown below
+![photo]()
 ### 3. Open GitHub Desktop
 > You'll be able to find it the same way as Powershell, as shown below
 ![GitHubDesktop1](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20074016.png?raw=true)
