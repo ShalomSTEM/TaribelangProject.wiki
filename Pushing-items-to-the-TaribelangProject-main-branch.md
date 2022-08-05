@@ -23,7 +23,7 @@
 ![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20122350.png?raw=true)
 ## 4. Publish to GitHub
 > Press the publish to GitHub button as shown below, this will make the branch show up for everyone else on GitHub.
-![photo](photo)
+![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144050.png?raw=true)
 ## Now you're free to make changes in PyCharm
 
 ## Creating a branch online
