@@ -1,5 +1,5 @@
 # Preperations:
-### This WIKI entry aims to get your development environment ready for programming. There aren't many steps, and it'll only take a couple of minutes.
+### This WIKI entry aims to get your development environment ready for programming. There aren't many steps, and it'll only take a couple of minutes. Once you're done this and ready to start programming follow onto the [**next guide**](https://github.com/ShalomSTEM/TaribelangProject/wiki/Pushing-items-to-the-TaribelangProject-main-branch)
 
 ## Installing GitHub Desktop
 ### 1. Open Powershell
@@ -18,5 +18,5 @@
 > Select the project either `ShalomSTEM/TaribelangProject` or `ShalomSTEM/graphics` and press `Clone (repository name)`
 ![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20104730.png?raw=true)
 ### 6. Done!
-> You are now done! Make sure to follow onto the next guide once you are ready, make sure to press _Fetch origin_ as well.
+> You are now done! Make sure to follow onto the [**next guide**](https://github.com/ShalomSTEM/TaribelangProject/wiki/Pushing-items-to-the-TaribelangProject-main-branch) once you are ready, make sure to press _Fetch origin_ as well.
 ![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20104749.png?raw=true)
