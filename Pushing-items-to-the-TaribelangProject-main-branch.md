@@ -11,7 +11,17 @@
 * Making a PR request to push to the main branch.
 
 ## Creating a branch from GitHub Desktop
-
+## 1. Get to the Taribelang Project page
+> Same screen as you should've been at the end of the previous guide.
+![photo](photo)
+## 2. Press the branch button
+> At the top of the screen there will be a branch button that will most likely say main below it, as seen in the photo just below step 3.
+## 3. Press the create branch button
+> Press the create branch button and name it, as shown in the photo below.
+![photo](photo)
+## 4. Publish to GitHub
+> Press the publish to GitHub button as shown below, this will make the branch show up for everyone else on GitHub.
+![photo](photo)
 ## Creating a branch online
 To create a branch:
 1. Click the "branch" button <br>
