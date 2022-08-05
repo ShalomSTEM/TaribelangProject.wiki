@@ -3,7 +3,12 @@
 
 ## Installing GitHub Desktop
 ### 1. Open Powershell
-> This can simply be done by searching for powershell in the start menu 
+> This can simply be done by searching for PowerShell in the start menu 
 ![Install1](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20073358.png?raw=true)
 ### 2. Type in: `winget install -e --id GitHub.GitHubDesktop`
 > Then follow the prompts, as shown below
+### 3. Open GitHub Desktop
+> You'll be able to find it the same way as powershell
+### 4. Sign into GitHub Desktop
+> I am unable to get back to the original welcome screen, but you'll be able to see a _Sign into GitHub.com_ button just below the middle-left of the screen.
+### 5. 
