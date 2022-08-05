@@ -41,6 +41,8 @@ Here you are free to upload the files you want to or edit files
 Edit files by clicking the pencil:
 ![branch6](https://user-images.githubusercontent.com/110280664/182059941-34e5b73a-0f79-49be-82d0-0b963a68df01.PNG)<br>
 
+## Submitting changes via GHD
+
 ## Submitting a Pull Request
 ## 1. Click Contribute <br>
 ![pr1](https://user-images.githubusercontent.com/110280664/182060651-dad43eac-93d6-4c42-affa-d497bb1d9b5a.PNG)<br>
