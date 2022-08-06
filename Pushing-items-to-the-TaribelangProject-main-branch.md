@@ -41,7 +41,7 @@ Edit files by clicking the pencil:
 ![branch6](https://user-images.githubusercontent.com/110280664/182059941-34e5b73a-0f79-49be-82d0-0b963a68df01.PNG)<br>
 ## Submitting changes via GHD<a name="committing" />
 ## 1. Make your changes
-> Open the repository folder (in your Documents/Github/TaribelangProject) and save it.
+> Open the repository folder (in your Documents/Github/TaribelangProject) and change something in it.
 ## 2. Save your changes and go back to GHD
 > Save any changes you made and go back to GHD; you should see a similar screen to the one shown below with the changes you made <br>
 ![photo](https://github.com/samh06/samh06/blob/master/images/Screenshot%202022-08-05%20144043.png?raw=true)
