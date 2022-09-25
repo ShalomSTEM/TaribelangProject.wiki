@@ -1,3 +1,5 @@
+# Most of this is irrelevant now.
+
 # Using GitHub
 ### Pushing to the main branch
 > First, I'll explain this GitHub repository's three types of branches.
